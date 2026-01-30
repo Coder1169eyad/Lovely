@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>❤️ | موقعنا الجميل</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Naskh Arabic', serif;
+            background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+            color: #5a3d5c;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+            background-image: url('https://images.unsplash.com/photo-1518568814500-bf0f8d125f46?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-blend-mode: overlay;
+            background-color: rgba(255, 255, 255, 0.85);
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(160, 80, 120, 0.3);
+            padding: 30px 25px;
+            border: 2px solid #ff7eb3;
+            position: relative;
+            overflow: hidden;
+            margin: 20px;
+        }
+
+        .header {
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .heart {
+            color: #ff4d7e;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        h1 {
+            color: #b33971;
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: #d87093;
+            font-size: 1rem;
+            margin-bottom: 20px;
+        }
+
+        .message-box {
+            background: linear-gradient(to right, #ffeaf0, #fff0f5);
+            border-radius: 20px;
+            padding: 25px;
+            margin: 25px 0;
+            border: 2px dashed #ffb6c1;
+            text-align: center;
+        }
+
+        .message {
+            font-size: 1.5rem;
+            line-height: 1.8;
+            color: #8b2252;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .message-small {
+            font-size: 1.2rem;
+            color: #a64d79;
+            margin-top: 15px;
+            font-weight: 500;
+        }
+
+        .journey-btn {
+            display: inline-block;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            color: white;
+            text-decoration: none;
+            font-size: 1.4rem;
+            font-weight: bold;
+            padding: 18px 40px;
+            border-radius: 50px;
+            margin: 25px auto;
+            box-shadow: 0 8px 20px rgba(255, 105, 180, 0.4);
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .journey-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(255, 105, 180, 0.6);
+            background: linear-gradient(to right, #ff7eb3, #ff758c);
+        }
+
+        .journey-btn:active {
+            transform: translateY(0);
+        }
+
+        .journey-btn i {
+            margin-left: 10px;
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 0.9rem;
+            color: #888;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            color: #ff7eb3;
+            font-size: 1.5rem;
+            transition: transform 0.3s;
+        }
+
+        .social-icons a:hover {
+            transform: scale(1.3);
+        }
+
+        .hashtags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .hashtag {
+            background-color: #f8e1e7;
+            color: #b33971;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        /* زخارف */
+        .decoration {
+            position: absolute;
+            font-size: 1.2rem;
+            color: rgba(255, 182, 193, 0.7);
+            z-index: -1;
+        }
+
+        .dec1 { top: 10px; right: 15px; }
+        .dec2 { bottom: 15px; left: 20px; transform: rotate(45deg); }
+        .dec3 { top: 40px; left: 30px; }
+        .dec4 { bottom: 40px; right: 25px; transform: rotate(-30deg); }
+
+        /* للجوال */
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px 15px;
+            }
+            .message {
+                font-size: 1.3rem;
+            }
+            .journey-btn {
+                font-size: 1.2rem;
+                padding: 15px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- زخارف -->
+        <div class="decoration dec1"><i class="fas fa-heart"></i></div>
+        <div class="decoration dec2"><i class="fas fa-star"></i></div>
+        <div class="decoration dec3"><i class="fas fa-heart"></i></div>
+        <div class="decoration dec4"><i class="fas fa-star"></i></div>
+
+        <div class="header">
+            <div class="heart">
+                <i class="fas fa-heart"></i>
+            </div>
+            <h1>إليك ❤️</h1>
+            <p class="subtitle">أحلى وأغلى شخص في حياتي</p>
+        </div>
+
+        <div class="message-box">
+            <p class="message">
+                أنت نور حياتي وسر سعادتي<br>
+                كل لحظة معاكي بتساوي الدنيا<br>
+                حبك في قلبي مكانه مايتشاش
+            </p>
+            <p class="message-small">
+                انتي أجمل حاجة حصلتلي في الحياة<br>
+                وحشتيني حتى لو انتي قدامي
+            </p>
+        </div>
+
+        <!-- الزر الذي سيرسل الرابط -->
+        <a href="https://wa.me/201234567890?text=أهلاً%20حبيبي%20❤️" class="journey-btn" id="journeyBtn" target="_blank">
+            <i class="fas fa-play-circle"></i> ابدأ الرحلة +
+        </a>
+
+        <div class="hashtags">
+            <span class="hashtag">#couple</span>
+            <span class="hashtag">#website</span>
+            <span class="hashtag">#lovelyyy</span>
+            <span class="hashtag">#lovely</span>
+        </div>
+
+        <div class="footer">
+            <p>❤️ Carlos Desin</p>
+            <p>lovelyyy · 2025-11-17</p>
+            
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // يمكنك تغيير الرابط هنا ليأخذ المستخدم لأي مكان تريد
+        document.getElementById('journeyBtn').addEventListener('click', function() {
+            // هنا يمكنك إضافة أي حدث قبل الانتقال للرابط
+            console.log('بدأت الرحلة الرومانسية! ❤️');
+            
+            // إذا أردت فتح نافذة منبثقة بدلاً من الانتقال مباشرة:
+            // window.open('https://example.com', '_blank');
+        });
+
+        // تأثيرات بسيطة عند التحميل
+        window.addEventListener('load', function() {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 1s';
+            
+            setTimeout(function() {
+                document.body.style.opacity = '1';
+            }, 300);
+        });
+    </script>
+</body>
+</html>
